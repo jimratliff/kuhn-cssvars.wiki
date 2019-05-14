@@ -1,7 +1,6 @@
 {|class='wikitable'
-|- !Sass variable|Custom property|Value
-|- !sass/variables-site/_colors.scss|||- 
-!$color__grey_black|--color-grey-black|hsl(210, 10%, 15%)
+|- !Sass variable|Custom property|Value 
+|-!$color__grey_black|--color-grey-black|hsl(210, 10%, 15%)
 |- !$color__grey_dark|--color-grey-dark|hsl(210, 10%, 27%)
 |- !$color__grey_light|--color-grey-light|hsl(0, 0%, 80%)
 |- !$color__grey_x_light|--color-grey-x-light|hsl(0, 0%, 95%)
@@ -23,7 +22,6 @@
 |- !$color__border-button-focus|--color-border-button-focus|#aaa #bbb #bbb
 |- !$color__border-input|--color-border-input|#ccc
 |- !$color__border-abbr|--color-border-abbr|#666
-|- !/sass/variables-site/_typography.scss||
 |- !$font__main|--font-main|'Rubik', sans-serif
 |- !$font__meta|--font-meta|'Roboto Mono', sans-serif
 |- !$font__code|--font-code|Monaco, Consolas, "Andale Mono", "DejaVu Sans Mono", monospace
