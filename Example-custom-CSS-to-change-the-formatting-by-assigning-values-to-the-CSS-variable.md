@@ -14,8 +14,6 @@ Note: "Additional CSS," as well as many custom-CSS plugins, do not understand (a
 }
 ```
 The above code will result in the following changes:
-
-On the front page:
 - "Hello World!" appears in a serif font (rather than the default sans-serif Rubik).
 - The post-meta line (e.g., "Published May 13, 2019") appears in a cursive font (rather than the default Roboto Mono font)
 - The body text appears in green.
