@@ -2,7 +2,7 @@ The following code is provided as a test showing that you can indeed change the 
 
 The below code can be entered in Dashboard » Appearance » Customize » Additional CSS (or any of many [plugins for the entry of custom CSS](https://wordpress.org/plugins/search/%22custom+css%22/)).
 
-Note: "Additional CSS," as well as many custom-CSS plugins, do not understand that CSS variables are valid CSS, and they flag them as errors (e.g., `Expected RBRACE`). However, you can typically override their complaints. (E.g., in "Additional CSS" you will see a checkbox "Update anyway, even though it might break your site?")
+Note: "Additional CSS," as well as many custom-CSS plugins, do not understand (at least as of May 2019) that CSS variables are valid CSS, and they flag them as errors (e.g., `Expected RBRACE`). However, you can typically override their complaints. (E.g., in "Additional CSS" you will see a checkbox "Update anyway, even though it might break your site?")
 ```
 :root{
 	--color-link: blue;
