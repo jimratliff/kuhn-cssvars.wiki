@@ -1,6 +1,6 @@
 The following code is provided as a test showing that you can indeed change the formatting of a WordPress website by specifying values for the new CSS variables.
 
-The below code can be entered in Dashboard » Customize » Additional CSS (or any of many [plugins for the entry of custom CSS](https://wordpress.org/plugins/search/%22custom+css%22/)).
+The below code can be entered in Dashboard » Appearance » Customize » Additional CSS (or any of many [plugins for the entry of custom CSS](https://wordpress.org/plugins/search/%22custom+css%22/)).
 
 Note: "Additional CSS," as well as many custom-CSS plugins, does not understand that CSS variables are valid CSS, and they it flasg them as errors (e.g., `Expected RBRACE`). However, you can typically override their complaints. (E.g., in "Additional CSS" you will see a checkbox "Update anyway, even though it might break your site?")
 ```
