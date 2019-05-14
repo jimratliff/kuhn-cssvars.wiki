@@ -1,3 +1,5 @@
+Table listing (a) the original Sass variable name, (b) the corresponding CSS variable name, and (c) the value associated with each Sass and/or CSS variable name:
+
 | Sass variable                         | Custom property             | Value                                                          |
 |---------------------------------------|-----------------------------|----------------------------------------------------------------|
 | sass/variables-site/_colors.scss      |                             |                                                                |
