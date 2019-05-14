@@ -21,7 +21,7 @@ wp-content/themes/kuhn-cssvars/sass/variables-site
 	--color-grey-black:		hsl(210, 10%, 15%)	;
 	--color-grey-dark:		hsl(210, 10%, 27%)	;
 	--color-grey-light:		hsl(0, 0%, 80%)		;
-	--color-grey-x-light:	hsl(0, 0%, 95%)		;
+	--color-grey-x-light:	        hsl(0, 0%, 95%)		;
 /*	Background color assignments */
 	--color-background-body:		#fff	;
 	--color-background-screen:		#f1f1f1	;
@@ -31,24 +31,24 @@ wp-content/themes/kuhn-cssvars/sass/variables-site
 	--color-background-ins:			#fff9c0	;
 /*	Text color assignments */
 	--color-text-screen:			#21759b	;
-	--color-text-input:				#666	;
+	--color-text-input:			#666	;
 	--color-text-input-focus:		#111	;
 /*	Border color assignments */
 	--color-border-button:			#ccc #ccc #bbb	;
-	--color-border-button-hover:	#ccc #bbb #aaa	;
-	--color-border-button-focus:	#aaa #bbb #bbb	;
+	--color-border-button-hover:	        #ccc #bbb #aaa	;
+	--color-border-button-focus:	        #aaa #bbb #bbb	;
 	--color-border-input:			#ccc			;
 	--color-border-abbr:			#666			;
 /*	Link color assignments */
 	--color-link:			var(--color-grey-black);
-	--color-link-visited:	var(--color-grey-dark);
+	--color-link-visited:	        var(--color-grey-dark);
 	--color-link-hover:		var(--color-grey-black);
 	--color-text-main:		var(--color-grey-black);
 /***	Refactors partial _typography.scss ****/
 	--font-main:				'Rubik', sans-serif			;
 	--font-meta:				'Roboto Mono', sans-serif	;
 	--font-code:				Monaco, Consolas, "Andale Mono", "DejaVu Sans Mono", monospace	;
-	--font-pre:					"Courier 10 Pitch", Courier, monospace							;
+	--font-pre:				"Courier 10 Pitch", Courier, monospace							;
 	--font-line-height-body:	1.5	;
 	--font-line-height-pre:		1.6	;
 }
@@ -70,7 +70,7 @@ $color__grey_x_light: hsl(0, 0%, 95%);
 $color__grey_black:		var(--color-grey-black)	;
 $color__grey_dark:		var(--color-grey-dark)	;
 $color__grey_light:		var(--color-grey-light)	;
-$color__grey_x_light:	var(--color-grey-x-light)	;
+$color__grey_x_light:	        var(--color-grey-x-light)	;
 
 /*
 $color__background-body: #fff;
@@ -106,7 +106,7 @@ $color__text-main: $color__grey_black;
 */
 
 $color__link:			var(--color-link)			;
-$color__link-visited:	var(--color-link-visited)	;
+$color__link-visited:	        var(--color-link-visited)	;
 $color__link-hover:		var(--color-link-hover)		;
 $color__text-main:		var(--color-text-main)		;
 
@@ -119,8 +119,8 @@ $color__border-abbr: #666;
 */
 
 $color__border-button:			var(--color-border-button)	;
-$color__border-button-hover:	var(--color-border-button-hover)	;
-$color__border-button-focus:	var(--color-border-button-focus)	;
+$color__border-button-hover:	        var(--color-border-button-hover);
+$color__border-button-focus:	        var(--color-border-button-focus);
 $color__border-input:			var(--color-border-input)	;
 $color__border-abbr:			var(--color-border-abbr)	;
 ```
@@ -140,10 +140,10 @@ $font__line-height-body: 1.5;
 $font__line-height-pre: 1.6;
 */
 
-$font__main:				var(--font-main)			;
-$font__meta:				var(--font-meta)			;
-$font__code:				var(--font-code)			;
-$font__pre:					var(--font-pre)				;
+$font__main:			var(--font-main)	    ;
+$font__meta:			var(--font-meta)	    ;
+$font__code:			var(--font-code)	    ;
+$font__pre:			var(--font-pre)		    ;
 $font__line-height-body:	var(--font-line-height-body);
-$font__line-height-pre:		var(--font-line-height-pre)	;
+$font__line-height-pre:		var(--font-line-height-pre) ;
 ```
